@@ -43,4 +43,4 @@ All three packages share a version number.
 4. Dart: `cd dart && dart pub publish --dry-run`, then `dart pub publish`
 5. JavaScript: `cd js && npm publish --dry-run`, then `npm publish`
 
-Use a token scoped to the single project for PyPI and npm rather than an account-wide token.
+PyPI and npm tokens: the first upload of a new PyPI project needs an account-wide token, because a project-scoped token can only be created once the project exists. After the first upload, delete that token and create one scoped to the single project for later releases. Keep tokens out of the repository and out of shell history.

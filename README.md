@@ -36,8 +36,36 @@ The reader is forgiving: any case, `na` or `n'`, curly apostrophes, and joins wr
 
 All three packages have the same name. The command line tool installed by the Python package is called `kirundi-text`.
 
-On Debian, Ubuntu and Linux Mint, plain `pip install` can stop with `externally-managed-environment`.
-Use `pipx` for the command line, or a virtual environment for the library.
+### Command line: use pipx
+
+[pipx](https://pipx.pypa.io) installs a command line tool in its own isolated environment and puts the command on your PATH. It works the same on every system and never touches your system Python.
+
+```bash
+pipx install kirundi_text
+kirundi-text num 1500        # igihumbi n'amajana atanu
+```
+
+If you do not have pipx yet:
+
+| System | Install pipx |
+|---|---|
+| Windows | `py -m pip install --user pipx` then `py -m pipx ensurepath` |
+| macOS | `brew install pipx` then `pipx ensurepath` |
+| Ubuntu, Debian, Linux Mint | `sudo apt install pipx` then `pipx ensurepath` |
+
+Close and reopen your terminal after `ensurepath`. To update later: `pipx upgrade kirundi_text`.
+
+### Library in a Python project: use a virtual environment
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
+pip install kirundi_text
+```
+
+On Debian, Ubuntu and Linux Mint, running `pip install` outside a virtual environment stops with
+`error: externally-managed-environment`. That is the system protecting its own Python, not a problem with this package.
+Use pipx for the command line, or a virtual environment as above for the library. Avoid `--break-system-packages`.
 
 ## Use it
 

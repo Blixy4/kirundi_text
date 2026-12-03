@@ -7,18 +7,29 @@ python -m kirundi_text <command> [options]
 
 ## Install
 
+Use [pipx](https://pipx.pypa.io). It installs the tool in its own isolated environment and puts `kirundi-text` on your PATH:
+
 ```bash
-pipx install kirundi_text        # recommended
+pipx install kirundi_text
 ```
 
-On Debian, Ubuntu and Linux Mint, `pip install` outside a virtual environment can fail with `externally-managed-environment`.
-`pipx` avoids that. Without pipx:
+If you do not have pipx yet:
+
+| System | Install pipx |
+|---|---|
+| Windows | `py -m pip install --user pipx` then `py -m pipx ensurepath` |
+| macOS | `brew install pipx` then `pipx ensurepath` |
+| Ubuntu, Debian, Linux Mint | `sudo apt install pipx` then `pipx ensurepath` |
+
+Close and reopen the terminal after `ensurepath`. Update with `pipx upgrade kirundi_text`.
+
+On Debian, Ubuntu and Linux Mint, plain `pip install` outside a virtual environment fails with `externally-managed-environment`.
+That is why pipx is recommended. Without pipx, use a virtual environment:
 
 ```bash
 python3 -m venv ~/.venvs/kirundi && ~/.venvs/kirundi/bin/pip install kirundi_text
+~/.venvs/kirundi/bin/kirundi-text num 1500
 ```
-
-Avoid `--break-system-packages`.
 
 ## Commands
 

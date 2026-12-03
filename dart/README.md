@@ -4,6 +4,8 @@ Numbers, dates and text tools for **Kirundi** (Ikirundi), the language of Burund
 Pure Dart, no dependencies. Works in Flutter, on the server and on the web.
 The same library exists for [Python](https://pypi.org/project/kirundi-text/) and [JavaScript](https://www.npmjs.com/package/kirundi_text) with identical behaviour.
 
+![kirundi_text on the command line: numbers, decimals, fractions, ordinals and dates in Kirundi](https://raw.githubusercontent.com/Blixy4/kirundi_text/main/docs/images/cli.png)
+
 ## Install
 
 ```bash

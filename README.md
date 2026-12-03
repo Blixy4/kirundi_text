@@ -4,25 +4,7 @@ Numbers, dates and text tools for **Kirundi** (Ikirundi), the language of Burund
 One small library with the same behaviour in **Python**, **Dart** and **JavaScript**, and a command line.
 No dependencies. MIT licensed.
 
-```text
-$ kirundi-text num 1500
-igihumbi n'amajana atanu
-
-$ kirundi-text num 45.4
-mirongo ine na gatanu n'ibice bine
-
-$ kirundi-text num -4/5
-haze bine vya gatanu
-
-$ kirundi-text ordinal 3
-ica gatatu
-
-$ kirundi-text words "mirongo ibiri n'icenda"
-29
-
-$ kirundi-text date 2026-12-03 --itariki
-Itariki 3 Kigarama 2026
-```
+![kirundi-text on the command line: 1500 is igihumbi n'amajana atanu, 200030 is ibihumbi amajana abiri n'itatu, 45.4 is mirongo ine na gatanu n'ibice bine, -4/5 is haze bine vya gatanu, the 100th is ic'ijana](https://raw.githubusercontent.com/Blixy4/kirundi_text/main/docs/images/cli.png)
 
 ## What it does
 
@@ -58,6 +40,8 @@ On Debian, Ubuntu and Linux Mint, plain `pip install` can stop with `externally-
 Use `pipx` for the command line, or a virtual environment for the library.
 
 ## Use it
+
+![kirundi_text in a Python session: to_words, decimal_to_words, fraction_to_words, ordinal_to_words, from_words and format_date](https://raw.githubusercontent.com/Blixy4/kirundi_text/main/docs/images/library.png)
 
 **Python**
 

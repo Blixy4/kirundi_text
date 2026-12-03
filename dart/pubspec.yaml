@@ -13,6 +13,12 @@ topics:
   - i18n
   - numbers
 
+screenshots:
+  - description: 'Numbers, decimals, fractions, ordinals and dates in Kirundi on the command line.'
+    path: screenshots/cli.png
+  - description: 'The same functions in a Python session; Dart and JavaScript behave identically.'
+    path: screenshots/library.png
+
 environment:
   sdk: '>=2.17.0 <4.0.0'
 

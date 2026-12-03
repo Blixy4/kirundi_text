@@ -4,6 +4,8 @@ Numbers, dates and text tools for **Kirundi** (Ikirundi), the language of Burund
 Zero dependencies, ES module, TypeScript types included. Node 18+ and browsers.
 The same library exists for [Python](https://pypi.org/project/kirundi-text/) and [Dart](https://pub.dev/packages/kirundi_text) with identical behaviour.
 
+![kirundi_text on the command line: numbers, decimals, fractions, ordinals and dates in Kirundi](https://raw.githubusercontent.com/Blixy4/kirundi_text/main/docs/images/cli.png)
+
 ```bash
 npm install kirundi_text
 ```

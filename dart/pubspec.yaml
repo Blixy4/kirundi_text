@@ -1,0 +1,20 @@
+name: kirundi_text
+description: >-
+  Numbers, dates and text tools for Kirundi (Ikirundi): digits to words and
+  back, decimals, fractions, ordinals, dates, search folding. No dependencies.
+version: 1.0.0
+homepage: https://github.com/Blixy4/kirundi_text
+repository: https://github.com/Blixy4/kirundi_text/tree/main/dart
+issue_tracker: https://github.com/Blixy4/kirundi_text/issues
+topics:
+  - kirundi
+  - burundi
+  - nlp
+  - i18n
+  - numbers
+
+environment:
+  sdk: '>=2.17.0 <4.0.0'
+
+dev_dependencies:
+  test: ^1.21.0

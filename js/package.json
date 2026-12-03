@@ -1,0 +1,23 @@
+{
+  "name": "kirundi_text",
+  "version": "1.0.0",
+  "description": "Numbers, dates and text tools for Kirundi (Ikirundi): digits to words and back, decimals, fractions, ordinals, dates, search folding. Zero dependencies.",
+  "type": "module",
+  "main": "kirundi.mjs",
+  "exports": "./kirundi.mjs",
+  "types": "kirundi.d.ts",
+  "files": ["kirundi.mjs", "kirundi.d.ts", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test test/kirundi.test.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["kirundi", "ikirundi", "burundi", "numbers", "nlp", "i18n"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Blixy4/kirundi_text.git",
+    "directory": "js"
+  },
+  "homepage": "https://github.com/Blixy4/kirundi_text#readme",
+  "bugs": { "url": "https://github.com/Blixy4/kirundi_text/issues" },
+  "license": "MIT"
+}

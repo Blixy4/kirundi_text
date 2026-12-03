@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "kirundi_text: numbers, dates and text tools for Kirundi"
+type: software
+authors:
+  - name: "Blixy4"
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/Blixy4/kirundi_text"
+keywords: [kirundi, ikirundi, burundi, nlp, numbers]

@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Package metadata: more keywords and Python version classifiers on PyPI, status badges in the README.
+- Docs: the grammar page no longer lists ordinals, fractions and negative numbers as missing.
+
 ## 1.0.0 (2026-12-03)
 
 First release, in Python, Dart and JavaScript with the same behaviour.

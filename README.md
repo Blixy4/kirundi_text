@@ -1,5 +1,11 @@
 # kirundi_text
 
+[![PyPI](https://img.shields.io/pypi/v/kirundi_text?label=PyPI)](https://pypi.org/project/kirundi-text/)
+[![pub.dev](https://img.shields.io/pub/v/kirundi_text?label=pub.dev)](https://pub.dev/packages/kirundi_text)
+[![npm](https://img.shields.io/npm/v/kirundi_text?label=npm)](https://www.npmjs.com/package/kirundi_text)
+[![Tests](https://github.com/Blixy4/kirundi_text/actions/workflows/test.yml/badge.svg)](https://github.com/Blixy4/kirundi_text/actions/workflows/test.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/Blixy4/kirundi_text/blob/main/LICENSE)
+
 Numbers, dates and text tools for **Kirundi** (Ikirundi), the language of Burundi.
 One small library with the same behaviour in **Python**, **Dart** and **JavaScript**, and a command line.
 No dependencies. MIT licensed.

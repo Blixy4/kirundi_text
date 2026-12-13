@@ -11,11 +11,20 @@ requires-python = ">=3.8"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "Blixy4" }]
-keywords = ["kirundi", "ikirundi", "burundi", "numbers", "nlp", "i18n", "tts"]
+keywords = ["kirundi", "ikirundi", "rundi", "burundi", "number-to-words", "numbers", "dates", "nlp", "i18n", "l10n", "localization", "text-normalization", "tts", "bantu", "african-languages", "low-resource-languages"]
 classifiers = [
   "Development Status :: 5 - Production/Stable",
   "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
   "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.8",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Internationalization",
+  "Topic :: Software Development :: Localization",
   "Topic :: Text Processing :: Linguistic",
   "Typing :: Typed",
 ]

@@ -69,7 +69,7 @@ These are conventions where usage varies or where the rule is a design decision,
 5. **Millions and billions** agree as class 10 loan nouns: `miliyoni zibiri`, `miliyoni imwe`.
 6. **Money.** `ifaranga rimwe` for one, `amafaranga` + class 6 agreement for more, `nta mafaranga` for zero.
 7. **Zero** is `ubusa`, with or without a class. `from_words` also accepts `zeru`.
-8. **Not included yet:** ordinals (first, second), fractions, negative numbers, and time of day.
+8. **Not included yet:** time of day. Ordinals (`ica mbere`, `ic'ijana`), fractions and negative numbers (`haze`) are supported.
 
 ## Dates
 
